@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+backend/.env
+backend/todo.db
+
+node_modules/
+frontend/dist/
+
+.DS_Store
